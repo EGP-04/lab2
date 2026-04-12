@@ -42,7 +42,7 @@ pipeline {
 
                 sh '''
                 . venv/bin/activate
-                python scripts/train.py
+                python train.py
                 '''
             }
         }
